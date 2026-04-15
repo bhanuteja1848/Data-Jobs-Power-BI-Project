@@ -1,4 +1,4 @@
-# 📊 Data Jobs Dashboard (Power BI Project)
+# 📊 Data Jobs Dashboard 
 
 ![Dashboard View](./Images/project1_photo1.png)
 
